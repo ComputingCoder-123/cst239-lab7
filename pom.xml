@@ -17,8 +17,13 @@
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
     </properties>
 
-    <!-- Project dependencies will be added in later labs. -->
     <dependencies>
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter</artifactId>
+            <version>5.12.2</version>
+            <scope>test</scope>
+        </dependency>
     </dependencies>
 
     <build>
@@ -49,7 +54,7 @@
                             <transformers>
                                 <transformer implementation=
                                     "org.apache.maven.plugins.shade.resource.ManifestResourceTransformer">
-                                    <mainClass>edu.gcu.cst239.sparks.james.driver.App</mainClass>
+                                    <mainClass>edu.gcu.cst239.kabwe.elijah.lab7.App</mainClass>
                                 </transformer>
                             </transformers>
                         </configuration>
