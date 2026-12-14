@@ -1,4 +1,4 @@
-package edu.gcu.cst239.sparks.james.driver;
+package edu.gcu.cst239.kabwe.elijah.lab7;
 
 /*
  * Maven Wrapper commands - run from the project root.
@@ -40,9 +40,8 @@ public class App {
      */
     public static void main(String[] args) {
         System.out.println("CST-239 Starter");
-        System.out.println("Student: Replace 'sparks.james' with your roster name in all packages");
-        System.out.println(
-                "Student: Modify  <mainClass>edu.gcu.cst239.sparks.james.driver.App</mainClass> in pom.xml to match your package name");
+        System.out.println("Package: edu.gcu.cst239.kabwe.elijah.lab7");
+        System.out.println("Main class: edu.gcu.cst239.kabwe.elijah.lab7.App");
 
     }
 }
